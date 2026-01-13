@@ -1,0 +1,11 @@
+class Amazon
+{
+	public static void main(String[]args)
+	{
+
+		System.out.print("Amazon");
+		System.out.print("Amazon");
+	}
+
+
+}
